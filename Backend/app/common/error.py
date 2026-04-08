@@ -13,7 +13,7 @@ def error_400(err):
 @error_bp.errorhandler(404) 
 def error_404(err): 
     return jsonify({ 
-        "error":"Recurso no encontrado", 
+        "error":"Recurso no se ha encontrado",
         "descripcion":str(err) 
     }), 404 
     
