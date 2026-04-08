@@ -13,7 +13,7 @@ categoria_bp = Blueprint('categoria', __name__)
 @swag_from({
     "summary": "Consultar general de categorías",
     "responses": {
-        200: {"description": "Lista de categorías"}
+        200: {"description": "Lista de categorías"},
         404: {"description": "No se encontraron categorías"}
     }
 })
@@ -71,8 +71,8 @@ def create_categoria():
 
 # ACTUALIZAR CATEGORIA
 @categoria_bp.route('/categorias/<int:categoria_id>', methods=['PUT'])
-def get_categoria_update(categoria_id): r
-eturn categoria_update(categoria_id) 
+def get_categoria_update(categoria_id): 
+    return categoria_update(categoria_id) 
 
 # ELIMINAR CATEGORIA 
 @categoria_bp.route("/categorias/<int:categoria_id>", methods=["DELETE"]) 

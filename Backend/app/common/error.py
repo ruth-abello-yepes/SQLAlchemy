@@ -1,4 +1,4 @@
-from flask import Blueprint 
+from flask import Blueprint
 from flasgger import swag_from 
 
 error_bp = Blueprint('error', __name__) 

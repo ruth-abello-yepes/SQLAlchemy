@@ -68,7 +68,7 @@ def get_product_detail(product_id):
         ], 
     'responses': { 
         201: {'description': 'Producto agregado exitosamente'},
-        400: {'description': 'Error en el registro'} 
+        400: {'description': 'Error en el registro'} ,
         422: {'description': 'Datos invalidos'}
         }
     })
@@ -107,7 +107,7 @@ def get_product_add():
         ], 
     'responses': { 
         200: {'description': 'Producto actualizado exitosamente'},
-        400: {'description': 'Error en la actualización'} 
+        400: {'description': 'Error en la actualización'} ,
         404: {'description': 'Producto no encontrado'} 
         }
     })

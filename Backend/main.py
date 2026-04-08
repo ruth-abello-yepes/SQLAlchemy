@@ -1,6 +1,7 @@
 from flask import Flask, jsonify 
 from flask_cors import CORS 
-from flasgger import Swagger 
+from flasgger import Swagger
+
 from app.models import db, Producto, Categoria, Entrada 
 from app.common import error_bp, Config 
 from app.controller import productos_bp, categoria_bp, entrada_bp 
