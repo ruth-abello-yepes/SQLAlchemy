@@ -42,7 +42,7 @@ class Entrada(db.Model):
         default=date.today 
     ) 
     
-    # Relación ORM 
+# Relación ORM 
     producto = relationship("Producto", backref="entradas") 
     
     def to_dict(self): 
